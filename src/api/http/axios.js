@@ -1,7 +1,8 @@
 import axios from 'axios'
 
 const api = axios.create({
-    baseURL: 'http://proyecto-canchas.test/api',
+    baseURL: import.meta.env.VITE_API_BASE_URL,
+    timeout: import.meta.env.VITE_API_TIMEOUT || 10000,
     headers: {
         'Accept': 'application/json',
         'Content-Type': 'application/json'
